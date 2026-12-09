@@ -1,0 +1,25 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Compiled binaries & objects
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Scan output artifacts
+*.json
+*.csv
+*.log
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
